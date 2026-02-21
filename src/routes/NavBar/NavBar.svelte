@@ -92,7 +92,7 @@
             transition:fade={{ duration: 250, easing: quintInOut }}
             class="text-primary text-2xl font-bold tracking-tight"
           >
-            red_string
+            E.X.M.A.
           </h2>
           <div 
             in:fade={{ duration: 500, easing: quintInOut }}
